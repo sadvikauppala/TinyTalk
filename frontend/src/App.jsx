@@ -13,7 +13,7 @@ import fish from './assets/fish.png';
 function App() {
   const [highlight, setHighlight] = useState(null);
   const [image, setImage] = useState(ocean_bg);
-  const [speechText, setSpeechText] = useState("Hi there! I'm Zubi. Welcome to our underwater adventure! 🌊 Are you ready to explore the deep blue sea?");
+  const [speechText, setSpeechText] = useState("Hi there! I'm Coco. Welcome to our underwater adventure! 🌊 Are you ready to explore the deep blue sea?");
   const { speak, isSpeaking } = useSpeechSynthesis();
   const { transcript, isListening, startListening, stopListening } = useSpeechRecognition();
 
@@ -120,7 +120,7 @@ function App() {
         <h1 className="text-5xl md:text-6xl font-extrabold text-blue-900 tracking-tight drop-shadow-sm">
           Tiny <span className="text-teal-600">Talk</span>
         </h1>
-        <p className="mt-2 text-blue-700 font-medium text-lg italic">Explore the deep with Zubi! 🫧🐢</p>
+        <p className="mt-2 text-blue-700 font-medium text-lg italic">Explore the deep with Coco! 🫧🐢</p>
       </header>
 
       <main className="relative z-10 w-full max-w-4xl flex flex-col items-center">
